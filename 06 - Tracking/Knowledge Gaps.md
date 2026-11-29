@@ -23,3 +23,9 @@ Hipóteses ainda a avaliar: closures, event loop, mutabilidade, concorrência e 
 | Condição de corrida | Diagnóstico inicial guiado; variação correta independente | 3 provisório | Simular interleaving inédito |
 
 D+1 (26/11): escopo/TDZ e referências permanecem nível 2; índices/valores nível 3 provisório, com erro aritmético inicial corrigido. Tempo nível 3, ainda com erro isolado em soma linear.
+
+## Evidências de 29/11
+- TDZ/shadowing e referências aninhadas: 5/5 independentes; nível 4 provisório nesses recortes, exceções gerais pendentes.
+- Busca binária: 5/5 independente, testes relatados; nível 4 provisório. Tempo 5/5, espaço 4/5 (justificar memória auxiliar). Depuração não observada.
+- React: listas/keys/composição 5/5, props/condicional 4/5, requisitos 3/5; imutabilidade/renderização 3/5 na revisão. Reforçar com estado no D3 e testes de fronteira.
+- SD: decomposição e orquestração 4/5, abstração e fluxos 3/5, antecipação de falhas 2/5; idempotência 4/5 independente. Reforçar concorrência e falhas externas.
