@@ -17,3 +17,7 @@ function Card({ children, ...rest }) {
 - Qual a diferença entre rest e spread nesse exemplo?
 - Como passar conteúdo JSX para um componente?
 - Por que não devemos modificar props?
+
+## Listas e composição
+
+- [[Lists Keys and Conditional Rendering]]
