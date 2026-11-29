@@ -17,3 +17,7 @@
 - Por que a busca binária exige ordenação?
 - Se a entrada dobrar, como crescem O(n) e O(log n)?
 - Um algoritmo rápido pode consumir muita memória?
+
+## Estruturas de dados
+
+- [[Arrays and Linked Lists]] — organização na memória, complexidade, custo amortizado e trade-offs.
