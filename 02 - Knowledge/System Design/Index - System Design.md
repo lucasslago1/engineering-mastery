@@ -7,3 +7,5 @@
 - ACID -> 
 	- Atomicidade: Garante que cada transferência seja executada integralmente ou não seja executada.
 	- Idempotência: uma operação é imdepotente quando executá-la repetidamente produz o mesmo efeito pretendido que executá-la uma única vez.
+
+- [[Decomposition and Modular Architecture]]
