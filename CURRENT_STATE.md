@@ -1,12 +1,10 @@
 # Estado atual
-- Data: 2026-11-26
-- Fase: 1 — Sprint 01; Dia 1 encerrado em 26/11/2026; Dia 2 ainda não iniciado.
-- Última ação: Dia 1 encerrado; revisão curricular híbrida aprovada em 26/11 após auditoria sem avaliação técnica. Progresso, quatro candidaturas, níveis provisórios e revisões preservados.
-- Próxima ação: após confirmação do aluno, iniciar Dia 2 com diagnóstico de tipos, igualdade, coerção e referências em JS, sem consulta; confirmar materiais conforme Sprint 01 e revisões devidas pela data. Em System Design, ensinar decomposição e diagramas básicos antes da prática; revisão guiada quando pré-requisitos ainda frágeis. Consultar revisão híbrida em CURRICULUM e METHODOLOGY.
-- Restante do Dia 1: nenhum bloco obrigatório; leitura complementar não confirmada; retenção pendente. Fechamento sem duração medida.
-- Tempo de sessão acumulado: 7h13min08s (430 min inteiros nos diários); restante até 8h: 46min52s. Intervalos, não medida de atenção.
-- Materiais: Origamid vitalício; seis livros comprados, chegada estimada ~30/11, não confirmada; confirmar sumários/edições ao receber.
+- Data: 2026-11-29
+- Fase 1 — Sprint 01; Dia 2 encerrado com seis blocos concluídos e carreira parcial.
+- Próxima ação: confirmar início D3, consultar Sprint 01, metodologia, lacunas e revisões; funções/pureza, Map/Set, eventos/estado e responsabilidades. Entrevista STAR adiada; candidaturas não confirmadas.
+- Fechamento: [[Day 02 - Closing 2026-11-29]]. Feedback do aluno pendente.
+- Tempo confirmado em 29/11: 2h34 até 16:01; retomada 16:42, fim sem horário confirmado. Tempo de 27/11 não reconciliado; não somar estimativas.
+- Materiais: Origamid e livros recebidos conforme relato em 27/11.
+- CineGraph: catálogo local, listas/keys/condicionais; correção final de prop e testes não confirmados.
 - Revisões: [[Spaced Repetition]]; lacunas: [[Knowledge Gaps]].
-- Projetos: CineGraph iniciado localmente; componentes e props implementados por relato e inspeção de código. Demais projetos não iniciados.
-- Bloqueios: dashboard com dados reais ainda não validado; visibilidade do repositório anteriormente pública.
-- Orientação do aluno: evitar baterias de testes e desvios; atividades com objetivo, tempo e evidência; encerrar diagnóstico quando suficiente.
+- Preservar currículo e rubrica aprovados; dashboard não validado.
