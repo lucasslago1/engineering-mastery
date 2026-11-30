@@ -1,1 +1,2 @@
-## Funções puras e impuras
+- Funções puras e impuras -> pura nao modifica, impura sim.
+- Rest parameters x spread operator -> Spread espalha, rest junta, se torna rest quando chamado nos parametros de uma funçao.
