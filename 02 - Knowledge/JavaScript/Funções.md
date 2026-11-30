@@ -1,2 +1,3 @@
 - Funções puras e impuras -> pura nao modifica, impura sim.
 - Rest parameters x spread operator -> Spread espalha, rest junta, se torna rest quando chamado nos parametros de uma funçao.
+- Funções de ordem superior -> função que recebe outra função como argumento, retorna uma função ou realiza ambas as operações.
