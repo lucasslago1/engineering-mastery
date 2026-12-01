@@ -1,2 +1,4 @@
 - O estado de uma aplicação representa as características dela naquele momento.
 - Se o react reagisse independente dos hooks, seria um caos. Por isso temos eles que são funções especiais que permite controlarmos o estado e o ciclo de vida de componentes funcionais.
+- Não modifique o estado diretamente. Utilize sempre a função de atualização do estado, pois ela que garante a reatividade dos componentes.
+- Dá para usar função de callback também.
