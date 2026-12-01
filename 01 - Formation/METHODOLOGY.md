@@ -52,3 +52,6 @@ Resolver → Validar → Refatorar → Comparar. Após tentativa autônoma, veri
 - Conferir dados que alimentam o dashboard e aderência ao currículo.
 - Atualizar CURRENT_STATE e realizar commits granulares no GitHub.
 - Distinguir confirmação remota de sincronização local; não declarar sincronização sem evidência.
+
+## Equilíbrio entre retenção e progressão — aprovado em 2026-12-01
+Usar como referência flexível 20% de revisão e retenção, 40% de conteúdo novo e 40% de aplicação prática, sem alterar carga, currículo, projetos ou rubrica. Em 4h líquidas, referência de 48/96/96 minutos. Conteúdo dominado segue para revisão espaçada; corrigir lacunas específicas sem reiniciar assuntos; registrar dificuldades persistentes e retomar depois, salvo quando bloquearem pré-requisitos. Integrar revisão aos projetos. Manter Resolver → Validar → Refatorar → Comparar, sem forçar refatorações desnecessárias. Avaliar na retrospectiva se houve progressão suficiente e retenção demonstrada; ajustar a distribuição conforme evidências.
