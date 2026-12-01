@@ -1,12 +1,11 @@
 # Estado atual
-- Data: 2026-11-29
-- Fase 1 — Sprint 01; Dia 2 encerrado com seis blocos concluídos e carreira parcial.
-- Próxima ação: confirmar início D3, consultar Sprint 01, metodologia, lacunas e revisões; funções/pureza, Map/Set, eventos/estado e responsabilidades. Entrevista STAR adiada; candidaturas não confirmadas.
-- Fechamento: [[Day 02 - Closing 2026-11-29]]. Feedback registrado: aprendizado 4/5, autonomia 5/5, ritmo adequado; investigar procrastinação. Protocolo experimental de rotina aprovado em 29/11.
-- Tempo confirmado em 29/11: 2h34 até 16:01; retomada 16:42, fim sem horário confirmado. Tempo de 27/11 não reconciliado; não somar estimativas.
-- Materiais: Origamid e livros recebidos conforme relato em 27/11.
-- CineGraph: catálogo local, listas/keys/condicionais; correção final de prop e testes não confirmados.
-- Revisões: [[Spaced Repetition]]; lacunas: [[Knowledge Gaps]].
-- Preservar currículo e rubrica aprovados; dashboard não validado.
-
+- Data: 2026-12-01
+- Fase 1 — Sprint 01; sessão do Dia 3 encerrada em 30/11 às 20:16. Pendências curriculares não equivalem a conclusão integral do plano D3.
+- Próxima ação: confirmar início D4, consultar Sprint 01 e metodologia; recuperar responsabilidades em System Design e eventos/estado/busca em React antes de avançar conforme pré-requisitos. Revisar hash tables, funções, tipos e imutabilidade.
+- Fechamento: [[Day 03 - Closing 2026-11-30]]. Aprendizado 5/5, autonomia 5/5, ritmo adequado. Tempo consolidado 232 min, incluindo fechamento sem duração separada confirmada.
+- Materiais: Origamid adquirido e todos os livros recebidos, confirmado pelo aluno.
+- CineGraph: MovieList reutilizável, listas 5/4/8, CatalogSummary implementado; formatação final e testes não confirmados. Versionamento local com Claude Code pendente de confirmação.
+- Metodologia: ciclo Resolver → Validar → Refatorar → Comparar aprovado; preservar currículo, demais projetos e rubrica. Módulo guiado de testes previsto.
+- Revisões: [[Spaced Repetition]]; lacunas: [[Knowledge Gaps]]. Carreira e entrevista STAR pendentes de confirmação.
 - Experimento D3–D5: meta flexível de 4h líquidas/dia; sessões de 25 min (15 se necessário), início de 5 min, celular fora do alcance, pausas com retorno definido, leituras menores com aplicação, missões e feedback frequente. Medir tempo, atrasos, distrações, concentração, cansaço e retenção. Revisar após três dias; preservar currículo e rubrica. Horário fixo de início a combinar.
+- Histórico D2: [[Day 02 - Closing 2026-11-29]]; 2h34 confirmadas até 16:01, retomada 16:42 sem fim confirmado. Tempo de 27/11 não reconciliado. Dashboard não validado.
