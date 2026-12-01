@@ -1,11 +1,13 @@
 # Estado atual
 - Data: 2026-12-01
-- Fase 1 — Sprint 01; sessão do Dia 3 encerrada em 30/11 às 20:16. Pendências curriculares não equivalem a conclusão integral do plano D3.
-- Próxima ação: confirmar início D4, consultar Sprint 01 e metodologia; recuperar responsabilidades em System Design e eventos/estado/busca em React antes de avançar conforme pré-requisitos. Revisar hash tables, funções, tipos e imutabilidade.
-- Fechamento: [[Day 03 - Closing 2026-11-30]]. Aprendizado 5/5, autonomia 5/5, ritmo adequado. Tempo consolidado 232 min, incluindo fechamento sem duração separada confirmada.
+- Fase 1 — Sprint 01; Dia 4 encerrado antecipadamente por cansaço, pausa final 18:09. System Design e carreira pendentes.
+- Próxima ação: confirmar início D5, consultar Sprint 01 e recuperar responsabilidades/fluxo de dados em System Design e carreira. Revisões curtas e contextualizadas; preservar progressão.
+- Fechamento: [[Day 04 - Closing 2026-12-01]]. Aprendizado 3/5, autonomia 3/5, ritmo adequado, cansaço 4/5. 197 min registrados, incluindo discussões metodológicas; 45 min de vídeo sem início confirmado.
 - Materiais: Origamid adquirido e todos os livros recebidos, confirmado pelo aluno.
-- CineGraph: MovieList reutilizável, listas 5/4/8, CatalogSummary implementado; formatação final e testes não confirmados. Versionamento local com Claude Code pendente de confirmação.
+- CineGraph: favoritos locais por card e busca derivada na seção Todos os filmes, cinco e sete cenários validados respectivamente. Versionamento local não confirmado. Modelagem progressiva de System Design em módulo separado solicitada pelo aluno.
 - Metodologia: ciclo Resolver → Validar → Refatorar → Comparar aprovado; preservar currículo, demais projetos e rubrica. Módulo guiado de testes previsto.
 - Revisões: [[Spaced Repetition]]; lacunas: [[Knowledge Gaps]]. Carreira e entrevista STAR pendentes de confirmação.
 - Experimento D3–D5: meta flexível de 4h líquidas/dia; sessões de 25 min (15 se necessário), início de 5 min, celular fora do alcance, pausas com retorno definido, leituras menores com aplicação, missões e feedback frequente. Medir tempo, atrasos, distrações, concentração, cansaço e retenção. Revisar após três dias; preservar currículo e rubrica. Horário fixo de início a combinar.
 - Histórico D2: [[Day 02 - Closing 2026-11-29]]; 2h34 confirmadas até 16:01, retomada 16:42 sem fim confirmado. Tempo de 27/11 não reconciliado. Dashboard não validado.
+
+- D4: equilíbrio 20/40/40 aprovado. Notas livres em experimentação; planejamento antes do código e redução de dicas direcionadas propostos, não formalizados. Lacunas e revisões propostas detalhadas no fechamento D4; consolidar arquivos de acompanhamento e dashboard. Rever experimento de carga ao final de D5.
