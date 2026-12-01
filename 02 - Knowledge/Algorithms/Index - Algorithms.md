@@ -21,3 +21,5 @@
 ## Estruturas de dados
 
 - [[Arrays and Linked Lists]] — organização na memória, complexidade, custo amortizado e trade-offs.
+
+- [[Hash Tables]] — Map, complementos e trade-offs.
