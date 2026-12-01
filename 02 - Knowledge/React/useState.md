@@ -1,0 +1,2 @@
+- O estado de uma aplicação representa as características dela naquele momento.
+- Se o react reagisse independente dos hooks, seria um caos. Por isso temos eles que são funções especiais que permite controlarmos o estado e o ciclo de vida de componentes funcionais.
