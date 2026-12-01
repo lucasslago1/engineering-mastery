@@ -43,3 +43,10 @@ Registrar cada revisão como tarefa com prazo. Marcar concluída somente após t
 - [ ] Arrays/listas, React e decomposição — recuperação 📅 2026-12-06
 - [ ] Arrays/listas, React e decomposição — recuperação 📅 2026-12-13
 - [ ] Arrays/listas, React e decomposição — recuperação 📅 2026-12-29
+
+## Dia 03 — revisões novas
+- [ ] Map/hash, busca de pares, retorno de funções, keys, filtros e média com catálogo vazio — recuperação e transferência 📅 2026-12-01
+- [ ] Map/hash, busca de pares, retorno de funções, keys, filtros e média com catálogo vazio — recuperação e transferência 📅 2026-12-03
+- [ ] Map/hash, busca de pares, retorno de funções, keys, filtros e média com catálogo vazio — recuperação e transferência 📅 2026-12-07
+- [ ] Map/hash, busca de pares, retorno de funções, keys, filtros e média com catálogo vazio — recuperação e transferência 📅 2026-12-14
+- [ ] Map/hash, busca de pares, retorno de funções, keys, filtros e média com catálogo vazio — recuperação e transferência 📅 2026-12-30
