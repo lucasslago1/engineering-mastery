@@ -43,3 +43,12 @@ Code review: crítico (bugs, vulnerabilidades, violações de requisitos); impor
 
 ## Ciclo de prática — aprovado em 2026-11-30
 Resolver → Validar → Refatorar → Comparar. Após tentativa autônoma, verificar requisitos e casos extremos, simplificar e comparar alternativas com trade-offs. Não antecipar soluções, não confundir concisão com qualidade e não alterar carga, escopo ou rubrica vigente. Revisitar código antigo para medir evolução. Incluir módulo guiado de testes conforme progressão curricular.
+
+## Checklist obrigatório de encerramento — aprovado em 2026-12-01
+- Retrospectiva e auditoria pedagógica.
+- Registrar sessões individuais conforme Template - Session, sem duplicar minutos; explicitar incertezas e excluir auditoria quando mensurada separadamente.
+- Atualizar notas técnicas e índices do Obsidian com exemplos, lacunas e recuperação ativa.
+- Atualizar revisões espaçadas e evidências de avaliação.
+- Conferir dados que alimentam o dashboard e aderência ao currículo.
+- Atualizar CURRENT_STATE e realizar commits granulares no GitHub.
+- Distinguir confirmação remota de sincronização local; não declarar sincronização sem evidência.
