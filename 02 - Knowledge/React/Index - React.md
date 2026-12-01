@@ -21,3 +21,5 @@ function Card({ children, ...rest }) {
 ## Listas e composição
 
 - [[Lists Keys and Conditional Rendering]]
+
+- [[Catalog Composition]] — filtros, ordenação e indicadores.
