@@ -11,3 +11,9 @@
 - Histórico D2: [[Day 02 - Closing 2026-11-29]]; 2h34 confirmadas até 16:01, retomada 16:42 sem fim confirmado. Tempo de 27/11 não reconciliado. Dashboard não validado.
 
 - D4: equilíbrio 20/40/40 aprovado. Notas livres em experimentação; planejamento antes do código e redução de dicas direcionadas propostos, não formalizados. Lacunas e revisões propostas detalhadas no fechamento D4; consolidar arquivos de acompanhamento e dashboard. Rever experimento de carga ao final de D5.
+
+## Atualização 2026-12-02 — experimento preliminar
+- Próxima ação ativa: [[Experiment 00]] — iniciar briefing e pesquisa de referências. Experimento aprovado, ainda não iniciado.
+- Formação híbrida de 30 dias aprovada em princípio, com reversibilidade; currículo detalhado pendente de aprovação. Planejamento curricular suspenso até avaliar o piloto.
+- Estado original acima preservado: Dia 4 encerrado; próxima sessão original D5. Não alterar currículo, CineGraph ou contrato pedagógico durante o experimento.
+- Registrar execução e evidências em `08 - Hybrid Pilot/Experiment 00.md`. Nenhum gasto adicional ou projeto criado.
