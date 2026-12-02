@@ -17,3 +17,5 @@
 - Formação híbrida de 30 dias aprovada em princípio, com reversibilidade; currículo detalhado pendente de aprovação. Planejamento curricular suspenso até avaliar o piloto.
 - Estado original acima preservado: Dia 4 encerrado; próxima sessão original D5. Não alterar currículo, CineGraph ou contrato pedagógico durante o experimento.
 - Registrar execução e evidências em `08 - Hybrid Pilot/Experiment 00.md`. Nenhum gasto adicional ou projeto criado.
+
+- Segundo piloto aprovado: [[Experiment 01]], site premium para escritório de arquitetura fictício (não arquitetura de software). Executar após Experiment 00, com meta de 12h líquidas por projeto e custo adicional inicial zero. Comparar resultados antes de decidir sobre a formação híbrida. Ambos ainda não iniciados; próxima ação permanece briefing do Experiment 00.
