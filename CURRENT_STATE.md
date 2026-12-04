@@ -1,3 +1,12 @@
+# Estado atual — 2026-12-04
+
+- Fase ativa: [[JavaScript Mastery]] — imersão exclusiva de 10 dias efetivos, meta de 60h. Aprovada; ainda não iniciada.
+- Próxima ação vigente (substitui as anteriores): confirmar início do Dia 1 da imersão (Dia 5 global), ler plano e contrato pedagógico, executar diagnóstico prático e selecionar primeiro exercício. Projeto e-commerce vanilla e LeetCode integrados.
+- Currículo original, CineGraph e formação híbrida preservados, temporariamente suspensos. Candidaturas continuam. Não registrar horas sem confirmação.
+- Histórico anterior abaixo preservado como referência, não como instrução ativa.
+
+---
+
 # Estado atual
 - Data: 2026-12-01
 - Fase 1 — Sprint 01; Dia 4 encerrado antecipadamente por cansaço, pausa final 18:09. System Design e carreira pendentes.
